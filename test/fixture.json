@@ -1,0 +1,55 @@
+{
+  "sampleKind": "none",
+  "sampleFile": "sample.txt",
+  "sampleOptions": {
+    "sido": "서울특별시"
+  },
+  "mock": {
+    "/rest/biz_search_venture": {
+      "page": 1,
+      "per_page": 10,
+      "total": 142,
+      "total_pages": 15,
+      "max_page": 1000,
+      "items": [
+        {
+          "id": "B1234567890",
+          "name": "에이픽테크 주식회사",
+          "name_raw": "에이픽테크 주식회사",
+          "biz_no": "1234567890",
+          "ceo_name": "홍길동",
+          "addr": "서울특별시 강남구",
+          "industry_name": "소프트웨어 개발업",
+          "status": "active",
+          "status_label": "영업",
+          "founded_at": "2019-03",
+          "employees": 12
+        }
+      ]
+    }
+  },
+  "expect": {
+    "상호": "에이픽테크 주식회사",
+    "사업자번호": "1234567890"
+  },
+  "expectedRows": [
+    {
+      "상호": "에이픽테크 주식회사",
+      "사업자번호": "1234567890",
+      "대표": "홍길동",
+      "주소": "서울특별시 강남구",
+      "업종": "소프트웨어 개발업",
+      "상태": "영업",
+      "설립": "2019-03",
+      "직원수": 12,
+      "처리상태": "완료"
+    }
+  ],
+  "expectedEndpoints": [
+    "/rest/biz_search_venture"
+  ],
+  "expectedFirstParams": {
+    "sido": "서울특별시",
+    "page": "1"
+  }
+}

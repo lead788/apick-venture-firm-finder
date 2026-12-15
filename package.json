@@ -1,0 +1,25 @@
+{
+  "name": "apick-venture-firm-finder",
+  "version": "1.0.0",
+  "description": "벤처·스타트업 찾기 — 벤처·스타트업 성격의 사업자를 지역·키워드로 찾아 목록으로 저장합니다.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "venture-firm-finder": "bin/venture-firm-finder.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/venture-firm-finder.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "apick",
+    "korean-api",
+    "lead",
+    "venture"
+  ],
+  "author": "APICK",
+  "homepage": "https://apick.app"
+}
